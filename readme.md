@@ -38,7 +38,7 @@ https://roadmap.sh/projects/expense-tracker
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/expense-tracker-cli.git
+git clone https://github.com/SivaSanjaykumar/Expense-Tracker.git
 cd expense-tracker-cli
 ```
 
